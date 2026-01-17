@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-google-genai
+qdrant-client
+streamlit
+python-dotenv
+requests
+beautifulsoup4
